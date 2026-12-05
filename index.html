@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankit Kumar | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #111c33;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 80px 10%;
+    scroll-margin-top: 70px;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.home span {
+    color: #38bdf8;
+}
+
+.home p {
+    color: #cbd5e1;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 6px;
+    border: 1px solid #38bdf8;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact p {
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #111c33;
+    text-align: center;
+    padding: 20px;
+    color: #cbd5e1;
+}
+
+.menu-btn {
+    display: none;
+    background: #38bdf8;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Ankit.</div>
+
+    <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h1>Hello, I'm <span>Ankit Kumar</span></h1>
+    <h2>Computer Science Engineering Student</h2>
+    <p>
+        I am a B.Tech CSE student interested in web development,
+        technology and software development. I love learning
+        new technologies and building projects.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            My name is Ankit Kumar. I am pursuing B.Tech in
+            Computer Science and Engineering from Galgotias
+            University. I am interested in technology,
+            web development and problem solving.
+            My goal is to become a successful software developer.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.Tech - Computer Science Engineering</h3>
+        <p>Galgotias University</p>
+        <p>Expected Graduation: 2028</p>
+    </div>
+
+    <div class="card">
+        <h3>Class 12th - CBSE</h3>
+        <p>Prakash Bal Bharti Public School</p>
+    </div>
+
+    <div class="card">
+        <h3>Class 10th - CBSE</h3>
+        <p>Paras Public High School</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React.js</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">VS Code</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Amazon Clone</h3>
+            <p>
+                Developed an e-commerce website interface
+                using HTML and CSS with product sections
+                and responsive design.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Netflix Clone</h3>
+            <p>
+                Created a Netflix-inspired website interface
+                using HTML and CSS.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Crop Lens AI</h3>
+            <p>
+                A project designed to identify crop leaf
+                diseases and provide care suggestions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management App</h3>
+            <p>
+                A React application to register, search,
+                edit and delete student records.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card contact">
+        <p>Email: <a href="mailto:your-email@gmail.com">your-email@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank">My LinkedIn</a></p>
+        <p>GitHub: <a href="https://github.com/" target="_blank">My GitHub</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ankit Kumar | Personal Portfolio Website</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
